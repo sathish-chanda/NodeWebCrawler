@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "dependencies": {
-    "uuid": "8.2.0"
+    "uuid": "14.0.0"
   },
   "devDependencies": {},
   "scripts": {
